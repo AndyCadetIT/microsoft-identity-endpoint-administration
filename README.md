@@ -56,6 +56,7 @@ The project focuses on employee account management, access security, Windows end
 ## Project Documentation
 
 The technical report contains 44 pages, 36 figures, and an index of 41 evidence items documenting the administrative procedures, troubleshooting activities, verification results, and technical limitations.
+[View Full Technical Project Report (PDF)](./Microsoft%20Identity%20%26%20Endpoint%20Administration%20-%20Technical%20Project%20Report%20-%20Public.pdf)
 
 ## Environment and Limitations
 
